@@ -1,0 +1,44 @@
+<!doctype html>
+<html dir="auto">
+
+<head>
+  <style>
+    /* Auto-detect direction per text block: Arabic=RTL, English=LTR */
+    p,
+    li,
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6,
+    div,
+    td,
+    th {
+      unicode-bidi: plaintext !important;
+    }
+
+    /* Input areas: auto-detect direction from content */
+    textarea,
+    input,
+    [contenteditable="true"] {
+      unicode-bidi: plaintext !important;
+    }
+
+    /* Keep code blocks always LTR */
+    pre,
+    code,
+    pre *,
+    code * {
+      direction: ltr !important;
+      unicode-bidi: embed !important;
+      text-align: left !important;
+    }
+  </style>
+</head>
+
+<body style="margin: 0">
+  <div id="react-app" class="react-app-container" dir="auto"></div>
+</body>
+
+</html>
